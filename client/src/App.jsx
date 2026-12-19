@@ -25,8 +25,8 @@ const GithubIcon = ({ size = 16 }) => (
 );
 
 const SKILLS = [
-  { index: "01", title: "Languages", items: "JavaScript, TypeScript, Java, C" },
-  { index: "02", title: "Frontend", items: "React.js, Next.js, HTML5, CSS3" },
+  { index: "01", title: "Languages", items: "JavaScript, Java, C" },
+  { index: "02", title: "Frontend", items: "React.js, HTML5, CSS3" },
   { index: "03", title: "Backend", items: "Node.js, Express.js, REST APIs, Zod" },
   { index: "04", title: "Database & Tools", items: "MongoDB, Mongoose, Supabase, MySQL, Git, GitHub, Vitest, Vercel" },
   { index: "05", title: "AI-Assisted Development", items: "ChatGPT, Gemini, Claude, Google AI Studio — rapid prototyping, UI/UX & full-stack app building, debugging" },
