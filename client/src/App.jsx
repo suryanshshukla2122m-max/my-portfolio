@@ -29,6 +29,7 @@ const SKILLS = [
   { index: "02", title: "Frontend", items: "React.js, Next.js, HTML5, CSS3" },
   { index: "03", title: "Backend", items: "Node.js, Express.js, REST APIs, Zod" },
   { index: "04", title: "Database & Tools", items: "MongoDB, Mongoose, Supabase, MySQL, Git, GitHub, Vitest, Vercel" },
+  { index: "05", title: "AI-Assisted Development", items: "ChatGPT, Gemini, Claude, Google AI Studio — rapid prototyping, UI/UX & full-stack app building, debugging" },
 ];
 
 const EDUCATION = [
@@ -188,7 +189,7 @@ export default function App() {
               Builds <sup className="text-[10px] text-zinc-500">(03)</sup>
             </a>
             <a href="#skills" className="hover:text-white transition">
-              Skills <sup className="text-[10px] text-zinc-500">(04)</sup>
+              Skills <sup className="text-[10px] text-zinc-500">(05)</sup>
             </a>
             <a href="#contact" className="hover:text-white transition">Contact</a>
           </nav>
@@ -440,7 +441,7 @@ export default function App() {
                 <span className="text-xs text-zinc-500">{s.index}</span>
                 <h3 className="text-xl md:text-2xl font-bold">{s.title}</h3>
               </div>
-              <p className="text-sm text-zinc-300">{s.items}</p>
+              <p className="text-sm text-zinc-300 md:text-right md:max-w-md leading-relaxed">{s.items}</p>
             </div>
           ))}
         </div>
