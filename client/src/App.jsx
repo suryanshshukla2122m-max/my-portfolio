@@ -178,7 +178,7 @@ export default function App() {
         {/* Top Navigation Bar */}
         <header className="hero-nav relative z-30 flex items-center justify-between px-6 md:px-12 py-6">
           <a href="#home" className="text-base md:text-lg font-bold tracking-tight">
-            Suryansh<sup className="text-[10px] font-normal ml-0.5 text-zinc-400">®</sup>
+            SS.<sup className="text-[10px] font-normal ml-0.5 text-zinc-400">®</sup>
           </a>
 
           <nav className="hidden md:flex items-center gap-10 text-sm text-zinc-300">
@@ -231,7 +231,7 @@ export default function App() {
 
         {/* Massive Background Display Word */}
         <div className="hero-bg-word pointer-events-none select-none absolute inset-x-0 top-[13%] flex justify-center z-0 overflow-hidden">
-          <span className="text-[20vw] font-extrabold uppercase tracking-tighter text-white/[0.06] leading-none whitespace-nowrap">
+          <span className="text-[clamp(4rem,16.5vw,15.5rem)] font-extrabold uppercase tracking-tighter text-white/[0.06] leading-none whitespace-nowrap">
             SURYANSH
           </span>
         </div>
