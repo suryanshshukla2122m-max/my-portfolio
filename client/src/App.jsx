@@ -195,7 +195,7 @@ export default function App() {
 
           <div className="flex items-center gap-5">
             <a
-              href="/Suryansh_Shukla_Resume.pdf"
+              href="/Suryansh Shukla Resume.pdf"
               target="_blank"
               rel="noreferrer"
               className="hidden sm:flex items-center gap-1.5 text-xs font-medium text-zinc-300 hover:text-white transition"
