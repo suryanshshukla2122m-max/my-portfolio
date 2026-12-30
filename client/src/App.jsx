@@ -17,6 +17,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 // Ye saari files client/public/ folder me honi chahiye
 const profileImg = "/profile.png";
+const profileClosedImg = "/profile_closed.png";
 
 const GithubIcon = ({ size = 16 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -25,8 +26,8 @@ const GithubIcon = ({ size = 16 }) => (
 );
 
 const SKILLS = [
-  { index: "01", title: "Languages", items: "JavaScript, Java, C" },
-  { index: "02", title: "Frontend", items: "React.js, HTML5, CSS3" },
+  { index: "01", title: "Languages", items: "JavaScript, TypeScript, Java, C" },
+  { index: "02", title: "Frontend", items: "React.js, Next.js, HTML5, CSS3" },
   { index: "03", title: "Backend", items: "Node.js, Express.js, REST APIs, Zod" },
   { index: "04", title: "Database & Tools", items: "MongoDB, Mongoose, Supabase, MySQL, Git, GitHub, Vitest, Vercel" },
   { index: "05", title: "AI-Assisted Development", items: "ChatGPT, Gemini, Claude, Google AI Studio — rapid prototyping, UI/UX & full-stack app building, debugging" },
@@ -95,8 +96,24 @@ const PROJECTS = [
 export default function App() {
   const containerRef = useRef(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isBlinking, setIsBlinking] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", purpose: "Placement / Job", message: "" });
   const [status, setStatus] = useState({ loading: false, msg: "", error: false });
+
+  useEffect(() => {
+    let blinkTimeout;
+    const blinkInterval = setInterval(() => {
+      setIsBlinking(true);
+      blinkTimeout = setTimeout(() => {
+        setIsBlinking(false);
+      }, 140);
+    }, 3500);
+
+    return () => {
+      clearInterval(blinkInterval);
+      clearTimeout(blinkTimeout);
+    };
+  }, []);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -237,20 +254,38 @@ export default function App() {
           </span>
         </div>
 
-        {/* Center Large Portrait — Full Suit Visible, Clean Black Blend */}
+        {/* Center Large Portrait — Smooth Natural Blinking Effect */}
         <div className="hero-portrait pointer-events-none absolute inset-x-0 bottom-0 flex justify-center items-end z-10">
-          <img
-            src={profileImg}
-            alt="Suryansh Shukla"
-            className="h-[88vh] md:h-[95vh] w-auto max-w-none object-cover object-top"
-            style={{
-              filter: "grayscale(100%) contrast(1.08) brightness(0.98)",
-              WebkitMaskImage:
-                "linear-gradient(to right, transparent 0%, black 16%, black 84%, transparent 100%)",
-              maskImage:
-                "linear-gradient(to right, transparent 0%, black 16%, black 84%, transparent 100%)",
-            }}
-          />
+          <div className="relative h-[88vh] md:h-[95vh] w-auto">
+            {/* Open Eyes Image (Base) */}
+            <img
+              src={profileImg}
+              alt="Suryansh Shukla"
+              className="h-full w-auto max-w-none object-cover object-top"
+              style={{
+                filter: "grayscale(100%) contrast(1.08) brightness(0.98)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent 0%, black 16%, black 84%, transparent 100%)",
+                maskImage:
+                  "linear-gradient(to right, transparent 0%, black 16%, black 84%, transparent 100%)",
+              }}
+            />
+            {/* Closed Eyes Image (Overlay) */}
+            <img
+              src={profileClosedImg}
+              alt="Suryansh Shukla Blinking"
+              aria-hidden="true"
+              className="absolute inset-0 h-full w-auto max-w-none object-cover object-top transition-opacity duration-[60ms] ease-in-out"
+              style={{
+                opacity: isBlinking ? 1 : 0,
+                filter: "grayscale(100%) contrast(1.08) brightness(0.98)",
+                WebkitMaskImage:
+                  "linear-gradient(to right, transparent 0%, black 16%, black 84%, transparent 100%)",
+                maskImage:
+                  "linear-gradient(to right, transparent 0%, black 16%, black 84%, transparent 100%)",
+              }}
+            />
+          </div>
           <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent" />
         </div>
 
@@ -452,7 +487,7 @@ export default function App() {
         <div className="reveal-up text-center mb-12">
           <p className="text-xs uppercase tracking-widest text-zinc-500 mb-3">04 — Contact</p>
           <h2 className="text-4xl md:text-6xl font-bold tracking-tight">Let&apos;s Talk</h2>
-        <p className="text-sm text-zinc-400 mt-3">
+          <p className="text-sm text-zinc-400 mt-3">
             Open to software development internships, job opportunities, and freelance projects.
           </p>
         </div>
