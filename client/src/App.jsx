@@ -114,20 +114,22 @@ const EDUCATION = [
 const PROJECTS = [
   {
     id: "01",
-    title: "SiteVoice AEC",
+    title: "SiteVoice AEC — Voice-Driven Construction Management Platform",
     category: "AI & Full-Stack MERN",
     image: "/sitevoice.png",
-    visualLabel: "Voice → Gemini → MongoDB",
+    visualLabel: "Architectural Concrete & Copper",
     summary:
-      "Voice-driven construction project management platform enabling site engineers to create and search tasks and snags hands-free using natural speech.",
+      "A luxury, voice-first full-stack construction site management platform built with the MERN stack, Gemini AI, and real-time Web Speech API. Overhauled with an 'Architectural Concrete & Copper' design system featuring custom WebGL shaders, smooth-scroll choreography, and 60–120 FPS performance optimizations.",
     points: [
-      "Complete Voice → Speech Recognition → Gemini Intent → Confirmation → REST API → MongoDB workflow.",
-      "RESTful APIs built in Node.js & Express.js with Mongoose schemas for project, task, and snag management.",
-      "Confirmation-based actions and structured error handling for reliable command execution.",
+      "Voice-First AI Workflow: Engineered hands-free site reporting using the Web Speech API, Web Audio API (AnalyserNode), and Gemini API to convert spoken construction updates into structured tasks, snags, and project actions in real time.",
+      "Full-Stack Architecture & Data Persistence: Built a modular Node.js / Express.js backend connected to MongoDB Atlas with Mongoose schemas for role-based team management, projects, tasks, and snag tracking.",
+      "Custom 'Architectural Concrete & Copper' Design System: Rebuilt the entire UI from the ground up with custom CSS design tokens, brushed-copper metallic accents, structural hairlines, and a transparent custom brand logo — eliminating generic boxy layouts.",
+      "High-End Motion Graphics & Shaders: Integrated a Three.js / GLSL interactive hero shader, custom GSAP animations (ScrollTrigger, CustomEase, DrawSVG, MotionPath), Lenis smooth scrolling, continuous 3D orbiting project cards with glass overlays, scroll-triggered metric rings, magnetic buttons, and a custom ring cursor.",
+      "Performance Optimization & Deployment: Streamlined GPU-heavy backdrop-filter blurs, film-grain overlays, and continuous border repaints with will-change: transform for smooth 60–120 FPS rendering across modals, tables, and panoramic banners, deployed live on Vercel via GitHub.",
     ],
-    tech: "React.js • Node.js • Express.js • MongoDB • Gemini API • Web Speech API",
-    live: "https://sitevoice-aec.ai.studio/",
-    github: "https://github.com/suryanshshukla2122m-max",
+    tech: "React.js · Node.js · MongoDB Atlas · Gemini AI · Web Speech API · Three.js · GSAP · Lenis · Vercel",
+    live: "https://sitevoice-aec-final.vercel.app",
+    github: "https://github.com/suryanshshukla2122m-max/sitevoice-aec-project",
     badge: "PROJECT // 01",
   },
   {
@@ -403,20 +405,17 @@ export default function App() {
       });
 
       contactTl
-        // Your Name -> straight from far left edge
         .fromTo(
           ".contact-field-left",
           { x: "-100vw", opacity: 0 },
           { x: 0, opacity: 1, duration: 0.9 }
         )
-        // Your Email -> straight from far right edge
         .fromTo(
           ".contact-field-right",
           { x: "100vw", opacity: 0 },
           { x: 0, opacity: 1, duration: 0.9 },
           "<"
         )
-        // Placement/Job -> left half from left edge + right half from right edge snapping in center
         .fromTo(
           ".contact-split-left",
           { x: "-100vw", opacity: 0 },
@@ -435,14 +434,12 @@ export default function App() {
           { opacity: 1, duration: 0.35 },
           "-=0.2"
         )
-        // Message Box -> zooms inward from outside (toward viewer)
         .fromTo(
           ".contact-field-zoom-out",
           { scale: 1.45, opacity: 0, filter: "blur(6px)" },
           { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.8 },
           "-=0.3"
         )
-        // Send Message -> emerges from deep inside the screen outward
         .fromTo(
           ".contact-field-emerge",
           { scale: 0.25, opacity: 0 },
@@ -870,7 +867,7 @@ export default function App() {
             <p className="text-xs font-bold text-white leading-tight flex items-center gap-1">
               <Asterisk size={11} /> SiteVoice AEC
             </p>
-            <p className="text-[10px] font-mono text-zinc-400 mt-0.5">Voice → Gemini → DB</p>
+            <p className="text-[10px] font-mono text-zinc-400 mt-0.5">Concrete &amp; Copper AI</p>
           </a>
         </div>
 
@@ -907,7 +904,6 @@ export default function App() {
 
       {/* FLOWING WAVY SCROLL-TRIGGER JOURNEY WRAPPER */}
       <div id="journey-wave" className="relative">
-        {/* Soft Wavy S-Curve SVG Ribbon drawing smoothly down the page on scroll */}
         <svg
           className="pointer-events-none hidden md:block absolute inset-0 w-full h-full z-0 opacity-35"
           viewBox="0 0 1200 2600"
@@ -946,7 +942,6 @@ export default function App() {
           </div>
 
           <div className="grid md:grid-cols-12 gap-10 items-start">
-            {/* True 3D Envelope Work Experience Card */}
             <div className="md:col-span-5 reveal-up envelope-wrapper relative">
               <div
                 onClick={() => setExpOpen(true)}
@@ -957,7 +952,6 @@ export default function App() {
                     : "border-white/20"
                 }`}
               >
-                {/* Envelope V-shaped Flap with Wax-Style Center Seal */}
                 <div
                   className={`envelope-flap pointer-events-none absolute inset-x-0 top-0 h-24 z-30 border-b border-white/30 bg-gradient-to-b from-zinc-900 to-black/95 flex items-center justify-center ${
                     expOpen ? "opened" : "closed"
@@ -969,7 +963,6 @@ export default function App() {
                   </span>
                 </div>
 
-                {/* Falling Glowing White Rose Petals */}
                 <div className="pointer-events-none absolute inset-0 overflow-hidden z-0">
                   {expOpen &&
                     WHITE_PETALS.map((petal) => (
@@ -1026,7 +1019,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* VFX Education Cards with Rolling Percentages */}
             <div className="md:col-span-7 space-y-4">
               {EDUCATION.map((edu) => (
                 <div
@@ -1113,7 +1105,7 @@ export default function App() {
                     </div>
                     <div className="p-4">
                       <p className="text-[10px] font-mono text-zinc-400 mb-1">{p.category}</p>
-                      <h3 className="text-base font-bold mb-1.5">{p.title}</h3>
+                      <h3 className="text-base font-bold mb-1.5 line-clamp-2">{p.title}</h3>
                       <p className="text-xs text-zinc-400 line-clamp-2 mb-3">{p.summary}</p>
                       <div className="flex items-center justify-between pt-2.5 border-t border-white/10 text-[10px] font-mono text-white">
                         <span className="flex items-center gap-1.5">
@@ -1212,7 +1204,6 @@ export default function App() {
             </p>
           </div>
 
-          {/* Open borderless form so inputs fly in smoothly from the outer edges of the viewport */}
           <form onSubmit={handleSubmit} className="relative z-10 space-y-4">
             <div className="grid md:grid-cols-2 gap-4">
               <input
@@ -1233,7 +1224,6 @@ export default function App() {
               />
             </div>
 
-            {/* Split Half-Left + Half-Right Joining in Center */}
             <div className="relative">
               <div className="pointer-events-none absolute inset-0 flex z-0">
                 <div className="contact-split-left w-1/2 h-full bg-white/[0.04] backdrop-blur-md border border-r-0 border-white/25" />
@@ -1256,7 +1246,6 @@ export default function App() {
               </select>
             </div>
 
-            {/* Zoom-Out Inward Textarea */}
             <textarea
               rows="4"
               required
@@ -1266,7 +1255,6 @@ export default function App() {
               className="contact-field-zoom-out w-full bg-white/[0.04] backdrop-blur-md border border-white/25 px-4 py-3.5 text-sm placeholder:text-zinc-500 focus:outline-none focus:border-white focus:bg-white/[0.07] transition"
             />
 
-            {/* Emerge From Deep Inside Screen Button */}
             <button
               type="submit"
               disabled={status.loading}
