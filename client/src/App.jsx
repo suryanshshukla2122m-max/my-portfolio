@@ -691,7 +691,7 @@ export default function App() {
 
           <div className="flex items-center gap-3 ml-auto md:ml-0">
             <a
-              href="/Suryansh Shukla Resume.pdf"
+              href="/Suryansh_Shukla_Resume_2027.pdf"
               target="_blank"
               rel="noreferrer"
               className="btn-kinetic group relative overflow-hidden hidden sm:flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-black bg-white px-4 py-2 rounded-full border border-white hover:shadow-[0_0_24px_rgba(255,255,255,0.45)] transition-all"
@@ -768,7 +768,7 @@ export default function App() {
 
               <div className="hud-menu-item pt-5 border-t border-white/15 flex items-center justify-between">
                 <a
-                  href="/Suryansh Shukla Resume.pdf"
+                  href="/Suryansh_Shukla_Resume_2027.pdf"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-black bg-white px-4 py-2 rounded-full hover:bg-zinc-200 transition"
