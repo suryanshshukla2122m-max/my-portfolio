@@ -1,4 +1,4 @@
-ï»¿import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import axios from "axios";
@@ -83,7 +83,7 @@ const SKILLS = [
 
 const EDUCATION = [
   {
-    period: "2024 â€“ Present",
+    period: "2024 – Present",
     degree: "B.Tech in CSE (Data Science)",
     org: "AKTU",
     prefix: "CGPA ",
@@ -92,7 +92,7 @@ const EDUCATION = [
     suffix: "",
   },
   {
-    period: "2022 â€“ 2024",
+    period: "2022 – 2024",
     degree: "Diploma in Information Technology",
     org: "BTEUP",
     prefix: "",
@@ -114,20 +114,20 @@ const EDUCATION = [
 const PROJECTS = [
   {
     id: "01",
-    title: "SiteVoice AEC â€” Voice-Driven Construction Management Platform",
+    title: "SiteVoice AEC — Voice-Driven Construction Management Platform",
     category: "AI & Full-Stack MERN",
     image: "/sitevoice.png",
     visualLabel: "Architectural Concrete & Copper",
     summary:
-      "A luxury, voice-first full-stack construction site management platform built with the MERN stack, Gemini AI, and real-time Web Speech API. Overhauled with an 'Architectural Concrete & Copper' design system featuring custom WebGL shaders, smooth-scroll choreography, and 60â€“120 FPS performance optimizations.",
+      "A luxury, voice-first full-stack construction site management platform built with the MERN stack, Gemini AI, and real-time Web Speech API. Overhauled with an 'Architectural Concrete & Copper' design system featuring custom WebGL shaders, smooth-scroll choreography, and 60–120 FPS performance optimizations.",
     points: [
       "Voice-First AI Workflow: Engineered hands-free site reporting using the Web Speech API, Web Audio API (AnalyserNode), and Gemini API to convert spoken construction updates into structured tasks, snags, and project actions in real time.",
       "Full-Stack Architecture & Data Persistence: Built a modular Node.js / Express.js backend connected to MongoDB Atlas with Mongoose schemas for role-based team management, projects, tasks, and snag tracking.",
-      "Custom 'Architectural Concrete & Copper' Design System: Rebuilt the entire UI from the ground up with custom CSS design tokens, brushed-copper metallic accents, structural hairlines, and a transparent custom brand logo â€” eliminating generic boxy layouts.",
+      "Custom 'Architectural Concrete & Copper' Design System: Rebuilt the entire UI from the ground up with custom CSS design tokens, brushed-copper metallic accents, structural hairlines, and a transparent custom brand logo — eliminating generic boxy layouts.",
       "High-End Motion Graphics & Shaders: Integrated a Three.js / GLSL interactive hero shader, custom GSAP animations (ScrollTrigger, CustomEase, DrawSVG, MotionPath), Lenis smooth scrolling, continuous 3D orbiting project cards with glass overlays, scroll-triggered metric rings, magnetic buttons, and a custom ring cursor.",
-      "Performance Optimization & Deployment: Streamlined GPU-heavy backdrop-filter blurs, film-grain overlays, and continuous border repaints with will-change: transform for smooth 60â€“120 FPS rendering across modals, tables, and panoramic banners, deployed live on Vercel via GitHub.",
+      "Performance Optimization & Deployment: Streamlined GPU-heavy backdrop-filter blurs, film-grain overlays, and continuous border repaints with will-change: transform for smooth 60–120 FPS rendering across modals, tables, and panoramic banners, deployed live on Vercel via GitHub.",
     ],
-    tech: "React.js Â· Node.js Â· MongoDB Atlas Â· Gemini AI Â· Web Speech API Â· Three.js Â· GSAP Â· Lenis Â· Vercel",
+    tech: "React.js · Node.js · MongoDB Atlas · Gemini AI · Web Speech API · Three.js · GSAP · Lenis · Vercel",
     live: "https://sitevoice-aec-final.vercel.app",
     github: "https://github.com/suryanshshukla2122m-max/sitevoice-aec-project",
     badge: "PROJECT // 01",
@@ -145,7 +145,7 @@ const PROJECTS = [
       "Admin Portal to manage product catalogs, media uploads, and live customer orders.",
       "Multer media uploads and Mongoose object modeling for optimized database queries.",
     ],
-    tech: "React.js â€¢ Node.js â€¢ Express.js â€¢ MongoDB â€¢ Mongoose â€¢ Multer",
+    tech: "React.js • Node.js • Express.js • MongoDB • Mongoose • Multer",
     live: "#",
     github: "https://github.com/suryanshshukla2122m-max",
     badge: "PROJECT // 02",
@@ -155,15 +155,15 @@ const PROJECTS = [
     title: "TokenTrim by Meterline",
     category: "Full-Stack FinOps / AI Infrastructure",
     image: "/tokentrim.png",
-    visualLabel: "24 Models â€¢ Zero Double-Counting",
+    visualLabel: "24 Models • Zero Double-Counting",
     summary:
       "A deterministic FinOps web app that audits multi-model LLM spend across 24 models from OpenAI, Anthropic, Google, Mistral, DeepSeek, and Groq with live annual savings.",
     points: [
-      "Pure TypeScript waterfall pricing engine: tier right-sizing, prompt caching (â‰¥1,024 tokens), 24h batch discounts, routing, and volume rates.",
+      "Pure TypeScript waterfall pricing engine: tier right-sizing, prompt caching (=1,024 tokens), 24h batch discounts, routing, and volume rates.",
       "Plain-English Gemini AI intake with Zod validation, review banner, and deterministic local fallback on API timeout/503.",
       "PII-stripped shareable audit links (/r/[id]) backed by Supabase & Resend; 15/15 Vitest unit & contract tests passing.",
     ],
-    tech: "Next.js â€¢ TypeScript â€¢ Zod â€¢ Supabase â€¢ Gemini API â€¢ Resend â€¢ Vitest â€¢ Vercel",
+    tech: "Next.js • TypeScript • Zod • Supabase • Gemini API • Resend • Vitest • Vercel",
     live: "https://llm-cost-optimizer-gamma.vercel.app",
     github: "https://github.com/suryanshshukla2122m-max/llm-cost-optimizer",
     badge: "PROJECT // 03",
@@ -775,7 +775,7 @@ export default function App() {
                 >
                   <FileText size={13} /> Resume PDF
                 </a>
-                <span className="text-[10px] font-mono text-zinc-500">Â© 2026</span>
+                <span className="text-[10px] font-mono text-zinc-500">© 2026</span>
               </div>
             </aside>
           </div>
@@ -788,7 +788,7 @@ export default function App() {
           </span>
         </div>
 
-        {/* Center Large Portrait â€” Slow-Motion Blinking */}
+        {/* Center Large Portrait — Slow-Motion Blinking */}
         <div className="hero-portrait pointer-events-none absolute inset-x-0 bottom-0 flex justify-center items-end z-10">
           <div className="relative h-[88vh] md:h-[94vh] w-auto">
             <img
@@ -828,7 +828,7 @@ export default function App() {
           </p>
         </div>
 
-        {/* Right Floating SiteVoice AEC Card â€” BELOW background name + 160 Dense Magnetic Grains */}
+        {/* Right Floating SiteVoice AEC Card — BELOW background name + 160 Dense Magnetic Grains */}
         <div className="hidden lg:block absolute right-10 top-[44%] z-20 w-52 h-[220px]">
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center z-30">
             {GRAINS.map((g) => (
@@ -877,6 +877,9 @@ export default function App() {
             <h1 className="hero-name-hover text-5xl sm:text-6xl md:text-[7vw] font-extrabold uppercase tracking-tighter leading-[0.88] text-white select-none">
               SURYANSH
             </h1>
+            <p className="text-xs sm:text-sm font-mono uppercase tracking-[0.22em] text-zinc-400 mt-2.5">
+              Freelancer • Full-Stack MERN Developer
+            </p>
           </div>
 
           <a
@@ -937,7 +940,7 @@ export default function App() {
               About &amp; Background
             </h2>
             <p className="text-[11px] font-mono uppercase tracking-[0.2em] text-zinc-500 mt-1.5">
-              01 â€” Experience
+              01 — Experience
             </p>
           </div>
 
@@ -1048,7 +1051,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* FEATURED BUILDS â€” NON-STOP 3D REVOLVING CAROUSEL */}
+        {/* FEATURED BUILDS — NON-STOP 3D REVOLVING CAROUSEL */}
         <section
           id="work"
           className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-white/10 overflow-hidden"
@@ -1121,7 +1124,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* TECHNICAL SKILLS (NO BOXES â€” CLEAN TEXT WITH ZOOM-IN HOVER) */}
+        {/* TECHNICAL SKILLS (NO BOXES — CLEAN TEXT WITH ZOOM-IN HOVER) */}
         <section
           id="skills"
           className="relative z-10 max-w-6xl mx-auto px-6 md:px-12 py-24 border-b border-white/10"
@@ -1169,7 +1172,7 @@ export default function App() {
                       >
                         <span>{item}</span>
                         {idx < s.itemsList.length - 1 && (
-                          <span className="text-zinc-600 text-[10px] pointer-events-none">â€¢</span>
+                          <span className="text-zinc-600 text-[10px] pointer-events-none">•</span>
                         )}
                       </span>
                     ))}
@@ -1180,7 +1183,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* LET'S TALK â€” NO OUTER BOX, FULL-SCREEN DIRECTIONAL CHOREOGRAPHY */}
+        {/* LET'S TALK — NO OUTER BOX, FULL-SCREEN DIRECTIONAL CHOREOGRAPHY */}
         <section
           id="contact"
           className="relative z-10 max-w-3xl mx-auto px-6 md:px-12 py-28"
@@ -1194,7 +1197,7 @@ export default function App() {
 
           <div className="reveal-up relative z-10 text-center mb-10">
             <p className="text-[11px] font-mono uppercase tracking-[0.28em] text-zinc-400 mb-2">
-              04 â€” Establish Connection
+              04 — Establish Connection
             </p>
             <h2 className="hero-name-hover text-4xl md:text-6xl font-extrabold tracking-tighter cursor-crosshair select-none">
               Let&apos;s Talk
@@ -1290,7 +1293,7 @@ export default function App() {
             <div className="flex items-start justify-between gap-4 border-b border-white/20 pb-4 mb-5">
               <div>
                 <p className="text-[10px] font-mono tracking-[0.2em] text-zinc-300 uppercase mb-1">
-                  {activeProject.badge} â€¢ {activeProject.category}
+                  {activeProject.badge} • {activeProject.category}
                 </p>
                 <h3 className="text-xl md:text-3xl font-bold tracking-tight text-white">
                   {activeProject.title}
@@ -1328,7 +1331,7 @@ export default function App() {
                     key={pt}
                     className="flex gap-2 p-2 border border-transparent hover:border-white/50 hover:bg-white/10 text-zinc-200 hover:text-white transition-all duration-200 cursor-default"
                   >
-                    <span className="font-mono shrink-0">â–¸</span>
+                    <span className="font-mono shrink-0">?</span>
                     <span>{pt}</span>
                   </li>
                 ))}
@@ -1368,7 +1371,7 @@ export default function App() {
 
       {/* ANIMATED FOOTER */}
       <footer className="relative z-10 border-t border-white/10 px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-5 text-xs text-zinc-400">
-        <p className="font-mono">Â© 2026 Suryansh Shukla</p>
+        <p className="font-mono">© 2026 Suryansh Shukla</p>
         <div className="flex items-center gap-3">
           <a
             href="mailto:suryanshshukla2122m@gmail.com"
